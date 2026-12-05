@@ -1,0 +1,27 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+
+web_search = "live"
+personality = "pragmatic"
+
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+approvals_reviewer = "auto_review"
+
+[sandbox_workspace_write]
+network_access = true
+
+[features]
+daemon_auto_start = false
+web_search_request = true
+
+[tui]
+status_line = ["model-with-reasoning", "current-dir", "context-remaining", "five-hour-limit", "weekly-limit"]
+status_line_use_colors = true
+fullscreen_transcript = false
+screen_reader_detection_done = true
+
+[desktop]
+localeOverride = "en-US"
+conversationDetailMode = "STEPS_PROSE"
+migratedFollowUpQueueToSteer = true

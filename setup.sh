@@ -32,3 +32,6 @@ ln -sf ${DIR}/claude/CLAUDE.md ${HOME}/.claude/CLAUDE.md
 
 mkdir -p ${HOME}/.agents/plugins
 ln -sf ${DIR}/agents/plugins/marketplace.json ${HOME}/.agents/plugins/marketplace.json
+
+ln -sf ${DIR}/codex/config.toml ${HOME}/.codex/config.toml
+ln -sf ${DIR}/codex/AGENTS.md ${HOME}/.codex/AGENTS.md
